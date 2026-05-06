@@ -4,6 +4,8 @@ alias mv="mv -i"
 alias ls="ls -l"
 alias l="ls -lAh"
 
+alias df="df -h"
+
 alias c="clear"
 
 alias tn="tmux new -s"
